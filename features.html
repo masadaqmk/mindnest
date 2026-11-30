@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Features — Mindnest</title>
+    <meta
+      name="description"
+      content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
+    />
+    <meta name="theme-color" content="#4b3a9a" />
+    <meta property="og:title" content="Features — Mindnest" />
+    <meta
+      property="og:description"
+      content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <nav aria-label="Main navigation">
+          <a class="brand" href="index.html" aria-label="Mindnest home"
+            ><img src="assets/brand.svg" width="36" height="36" alt="" /><span
+              >mindnest<em>.</em></span
+            ></a
+          ><button class="menu" aria-expanded="false" aria-controls="nav-links">
+            Menu
+          </button>
+          <div class="links" id="nav-links">
+            <a href="index.html">Home</a
+            ><a href="features.html" aria-current="page">Features</a
+            ><a href="how-it-works.html">How it works</a
+            ><a href="about.html">About</a><a href="contact.html">Contact</a
+            ><a class="btn nav-cta" href="features.html#popup"
+              >Explore Mindnest ↗</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap">
+        <section class="page-hero">
+          <span class="eyebrow">A closer look at your workspace</span>
+          <h1>Keep the ideas.<br /><i>Find your focus.</i></h1>
+          <p class="lead">
+            From the first useful paragraph to your next uninterrupted session,
+            Mindnest gives every part of your browsing day a little more
+            intention.
+          </p>
+          <div class="feature-jumps">
+            <a href="#remember">Remember</a><a href="#understand">Understand</a
+            ><a href="#focus">Focus</a><a href="#control">Your controls</a>
+          </div>
+        </section>
+        <section class="product-feature popup-showcase" id="popup">
+          <div class="feature-copy">
+            <span class="eyebrow"
+              >01 / A little perspective, one click away</span
+            >
+            <h2>Your day.<br />At a glance.</h2>
+            <p>
+              The extension popup brings a small, useful snapshot of your
+              browsing day right to Chrome's toolbar.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <strong>Today's activity</strong
+                ><span
+                  >See estimated active time, the number of websites visited,
+                  and the size of your saved vault.</span
+                >
+              </li>
+              <li>
+                <strong>Your weekly rhythm</strong
+                ><span
+                  >A seven-day activity chart puts today's browsing in
+                  context.</span
+                >
+              </li>
+              <li>
+                <strong>Quick actions</strong
+                ><span
+                  >Save the current page or selected text, enable page tools,
+                  set a website boundary, or open a focus session.</span
+                >
+              </li>
+              <li>
+                <strong>A moment to pause</strong
+                ><span
+                  >Pause tracking directly from the popup, or open your full
+                  workspace.</span
+                >
+              </li>
+            </ul>
+            <p class="micro">
+              Chrome-protected pages restrict page actions. Activity timing is
+              an estimate.
+            </p>
+          </div>
+          <figure class="popup-product">
+            <img
+              src="assets/popup.png"
+              width="399"
+              height="596"
+              alt="Mindnest popup showing daily statistics, a weekly activity chart, and page actions"
+              loading="lazy"
+            />
+            <figcaption>The compact Mindnest popup.</figcaption>
+          </figure>
+        </section>
+        <section class="product-feature" id="understand">
+          <div class="feature-copy">
+            <span class="eyebrow">02 / Browsing History Manager</span>
+            <h2>That page you saw?<br />It's easier to find.</h2>
+            <p>
+              Explore your existing Chrome history in a clear, searchable
+              activity table.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <strong>Search and filter</strong
+                ><span
+                  >Search page titles, URLs, and domains. Choose a date range
+                  and sort by recency or frequency.</span
+                >
+              </li>
+              <li>
+                <strong>Useful context</strong
+                ><span
+                  >Website names, favicons, visit counts, and last-visited dates
+                  help you recognize the right page.</span
+                >
+              </li>
+              <li>
+                <strong>Manage your history</strong
+                ><span
+                  >Open a result or explicitly delete all Chrome history visits
+                  for its URL after confirmation.</span
+                >
+              </li>
+            </ul>
+            <p class="micro">
+              Requires optional History permission. Results are limited to 5,000
+              entries per search. Internal extension pages are excluded.
+            </p>
+          </div>
+          <figure class="wide-product">
+            <a
+              href="assets/activity.png"
+              target="_blank"
+              rel="noopener"
+              aria-label="Open full-size activity screenshot"
+              ><img
+                src="assets/activity.png"
+                alt="Mindnest Activity page with searchable browsing history, visit counts, and date filters"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Activity · Select the image to view it at full size.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="product-feature" id="remember">
+          <div class="feature-copy">
+            <span class="eyebrow">03 / Smart Bookmark Manager</span>
+            <h2>Bookmarks that<br />feel organized.</h2>
+            <p>
+              Work with your real Chrome bookmarks in one comfortable workspace.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <strong>Keep links in order</strong
+                ><span
+                  >Create links and folders, edit titles and destinations, and
+                  move bookmarks between folders.</span
+                >
+              </li>
+              <li>
+                <strong>Find without digging</strong
+                ><span
+                  >Search bookmarks and folders, filter by folder, sort names,
+                  and choose how many rows to see.</span
+                >
+              </li>
+              <li>
+                <strong>Stay in sync</strong
+                ><span
+                  >Bookmark changes use Chrome's native bookmark system.
+                  Duplicate indicators help identify repeated
+                  destinations.</span
+                >
+              </li>
+            </ul>
+          </div>
+          <figure class="wide-product">
+            <a
+              href="assets/bookmarks.png"
+              target="_blank"
+              rel="noopener"
+              aria-label="Open full-size bookmarks screenshot"
+              ><img
+                src="assets/bookmarks.png"
+                alt="Mindnest bookmarks table showing folders, saved links, search, and pagination"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Bookmarks · Your native Chrome collection, thoughtfully presented.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="section feature-detail-grid">
+          <article>
+            <span class="eyebrow">Knowledge vault</span>
+            <h3>Keep the thought behind the link.</h3>
+            <p>
+              Save links, selected passages, and personal notes. Add tags and
+              collections, edit your saved memories, and search their contents
+              in a paginated table.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">On-page capture</span>
+            <h3>Catch an idea in the moment.</h3>
+            <p>
+              Select text on a supported website to reveal Create note and Save
+              text. A page-level bookmark button saves the current page to
+              Chrome bookmarks. You can also save selected text from the context
+              menu.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">Search insights</span>
+            <h3>Revisit what sparked your curiosity.</h3>
+            <p>
+              Review queries from supported Google, Bing, and DuckDuckGo search
+              URLs in Chrome history. Filter by provider, sort, and search the
+              results. Clearing insights sets a local cutoff without deleting
+              Chrome history.
+            </p>
+            <div class="feature-mini" aria-hidden="true">
+              <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                >Google · Bing · DuckDuckGo</b
+              ><i>↗</i>
+            </div>
+            <div class="feature-benefit">
+              <strong>Why it helps</strong>
+              <p>
+                Return to a research trail when you remember the question but
+                not the destination.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span class="eyebrow">Browsing Analytics</span>
+            <h3>See where your attention goes.</h3>
+            <p>
+              Review estimated active browsing time, website visits, saved
+              content, focus totals, daily trends, and your most visited
+              websites. Website insights use searchable, sortable tables.
+            </p>
+            <div class="feature-mini" aria-hidden="true">
+              <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                >Daily activity → trends → websites</b
+              ><i>↗</i>
+            </div>
+            <div class="feature-benefit">
+              <strong>Why it helps</strong>
+              <p>
+                Compare patterns over time and choose changes based on your own
+                activity.
+              </p>
+            </div>
+          </article>
+        </section>
+        <section class="product-feature" id="allowances">
+          <div class="feature-copy">
+            <span class="eyebrow">04 / Website Time Limits</span>
+            <h2>A daily allowance.<br />A little more balance.</h2>
+            <p>Give distracting websites a considered share of your day.</p>
+            <ul class="feature-list">
+              <li>
+                <strong>Choose your allowance</strong
+                ><span
+                  >Set daily active-time limits for a hostname, with optional
+                  subdomains and a local reset time.</span
+                >
+              </li>
+              <li>
+                <strong>See what's left</strong
+                ><span
+                  >A floating website timer shows remaining time, progress, and
+                  whether measurement is active or paused. Minimize it when you
+                  want less visual noise.</span
+                >
+              </li>
+              <li>
+                <strong>Pick up where you left off</strong
+                ><span
+                  >Usage persists across browser restarts. The dashboard shows
+                  used time, remaining allowance, and the next reset.</span
+                >
+              </li>
+            </ul>
+            <p class="micro">
+              Measurement pauses when you switch away, lose browser focus, or
+              become idle. Sleep and delayed alarms can affect timing.
+            </p>
+          </div>
+          <figure class="wide-product">
+            <a
+              href="assets/time-limits.png"
+              target="_blank"
+              rel="noopener"
+              aria-label="Open full-size time-limits screenshot"
+              ><img
+                src="assets/time-limits.png"
+                alt="Mindnest time limits showing daily allowances, used and remaining time, reset dates, and status switches"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Time limits · Daily boundaries that work around your routine.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="product-feature" id="focus">
+          <div class="feature-copy">
+            <span class="eyebrow">05 / Focus Mode</span>
+            <h2>One task.<br />A little less noise.</h2>
+            <p>
+              Choose distracting websites and give yourself a defined stretch of
+              focus.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <strong>Start a session</strong
+                ><span
+                  >Choose a session length and the hostnames you want blocked
+                  while it runs.</span
+                >
+              </li>
+              <li>
+                <strong>Follow your progress</strong
+                ><span
+                  >See your session countdown, review previous sessions, and
+                  track completed-session totals.</span
+                >
+              </li>
+              <li>
+                <strong>Keep boundaries consistent</strong
+                ><span
+                  >Permanent blocks, allowances, schedules, and focus rules work
+                  together. Removing one rule does not remove another active
+                  boundary.</span
+                >
+              </li>
+            </ul>
+          </div>
+          <figure class="wide-product">
+            <a
+              href="assets/focus.png"
+              target="_blank"
+              rel="noopener"
+              aria-label="Open full-size focus screenshot"
+              ><img
+                src="assets/focus.png"
+                alt="Mindnest Focus mode page with a 25-minute session starter and focus history"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Focus mode · A small commitment to your next task.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="section feature-detail-grid" id="control">
+          <article>
+            <span class="eyebrow">Website blocker</span>
+            <h3>Choose your boundaries.</h3>
+            <p>
+              Create permanent website blocks, include subdomains when needed,
+              and toggle or remove individual rules. Blocked navigation opens a
+              dedicated explanation page. Existing tabs are not forcibly closed.
+            </p>
+            <div class="feature-mini" aria-hidden="true">
+              <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                >Choose a hostname and scope</b
+              ><i>↗</i>
+            </div>
+            <div class="feature-benefit">
+              <strong>Why it helps</strong>
+              <p>
+                Turn a recurring distraction into an intentional choice instead
+                of relying only on willpower.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span class="eyebrow">Scheduled Website Blocking</span>
+            <h3>Let focus follow your day.</h3>
+            <p>
+              Schedule website boundaries on selected weekdays using local start
+              and end times. Overnight ranges continue into the next day. Enable
+              or pause schedules individually.
+            </p>
+            <div class="feature-mini" aria-hidden="true">
+              <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                >Weekdays → local hours → repeat</b
+              ><i>↗</i>
+            </div>
+            <div class="feature-benefit">
+              <strong>Why it helps</strong>
+              <p>
+                Create predictable periods for concentration without rebuilding
+                the same boundary every morning.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span class="eyebrow">Privacy & storage</span>
+            <h3>Your workspace stays local.</h3>
+            <p>
+              No account is required. Saved content, activity aggregates, and
+              rule configuration live in your Chrome profile. Mindnest does not
+              send this extension data to a developer backend or analytics
+              service.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">Data Management and Privacy Controls</span>
+            <h3>Keep control of your data.</h3>
+            <p>
+              Pause tracking, exclude domains, export a JSON backup, or import a
+              validated backup after confirmation. Clear vault content,
+              analytics and allowance usage, or blocking configuration
+              independently.
+            </p>
+            <div class="feature-mini" aria-hidden="true">
+              <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                >Pause · exclude · export · delete</b
+              ><i>↗</i>
+            </div>
+            <div class="feature-benefit">
+              <strong>Why it helps</strong>
+              <p>
+                Keep useful information while retaining a clear route to remove
+                or move your local data.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span class="eyebrow">Consistent tables</span>
+            <h3>Find the detail you need.</h3>
+            <p>
+              Module lists include search, relevant filters, sortable columns,
+              pagination, and a choice of 10, 20, 50, or 100 rows per page.
+              Edit, toggle, and delete actions remain beside the relevant entry.
+            </p>
+          </article>
+          <article>
+            <span class="eyebrow">A comfortable workspace</span>
+            <h3>Make it feel like yours.</h3>
+            <p>
+              Switch between light and dark dashboard appearances. Responsive
+              layouts keep navigation, summaries, and module content usable
+              across different window sizes.
+            </p>
+          </article>
+        </section>
+        <section class="section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">A complete toolkit</span>
+              <h2>Small details.<br />More useful every day.</h2>
+            </div>
+            <p>
+              Each tool has a specific job. Together, they help you connect what
+              you save with how you spend your attention.
+            </p>
+          </div>
+          <div class="deep-features">
+            <article id="activity-tracker" class="deep-feature">
+              <span class="eyebrow">Browsing Activity Tracker</span>
+              <div class="feature-mini" aria-hidden="true">
+                <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                  >Timer and measurement status</b
+                ><i>↗</i>
+              </div>
+              <h3>Understand the time you actually spend.</h3>
+              <p>
+                Mindnest estimates active browsing using the current tab,
+                browser focus, and idle state. Domain-level totals are recorded
+                by local date, so an inactive background tab is not treated as a
+                full day of attention.
+              </p>
+              <div class="feature-benefit">
+                <strong>Why it helps</strong>
+                <p>
+                  Use these estimates to notice patterns before deciding which
+                  habits you want to change.
+                </p>
+              </div>
+              <p class="micro">
+                Activity is approximate; sleep, abrupt shutdown, and delayed
+                browser events can affect totals.
+              </p>
+            </article>
+            <article id="website-insights" class="deep-feature">
+              <span class="eyebrow">Website Insights</span>
+              <div class="feature-mini" aria-hidden="true">
+                <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                  >Domain-level insights</b
+                ><i>↗</i>
+              </div>
+              <h3>Move from a total to the details.</h3>
+              <p>
+                Website tables show visit counts and estimated active time by
+                hostname. Site names and Chrome-provided favicons make entries
+                recognizable, while sorting and search help you compare
+                destinations.
+              </p>
+              <div class="feature-benefit">
+                <strong>Why it helps</strong>
+                <p>
+                  Find the websites that take a meaningful share of your day
+                  rather than guessing from the number of tabs open.
+                </p>
+              </div>
+              <p class="micro">
+                History permission supports visit counts; time aggregates are
+                recorded locally.
+              </p>
+            </article>
+            <article id="vault" class="deep-feature">
+              <span class="eyebrow">Personal Knowledge Vault</span>
+              <div class="feature-mini" aria-hidden="true">
+                <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                  >Links + notes + context</b
+                ><i>↗</i>
+              </div>
+              <h3>Keep meaning alongside the source.</h3>
+              <p>
+                A saved memory can contain a page URL, title, selected text,
+                personal note, tags, collection, and creation date. Search the
+                content, organize it by collection, edit the item, or delete it
+                after confirmation.
+              </p>
+              <div class="feature-benefit">
+                <strong>Why it helps</strong>
+                <p>
+                  Build a personal reference library that remembers why you
+                  saved something.
+                </p>
+              </div>
+              <p class="micro">
+                Vault data is stored locally; there is no Mindnest account sync.
+              </p>
+            </article>
+            <article id="save-webpages" class="deep-feature">
+              <span class="eyebrow">Save Webpages</span>
+              <div class="feature-mini" aria-hidden="true">
+                <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                  >Save link → return later</b
+                ><i>↗</i>
+              </div>
+              <h3>A useful page deserves a second look.</h3>
+              <p>
+                Save the current supported page from the extension popup or add
+                a URL manually in the dashboard. Mindnest keeps the link and its
+                title in your vault so you can reopen the original source.
+              </p>
+              <div class="feature-benefit">
+                <strong>Why it helps</strong>
+                <p>
+                  Keep references close without depending on a growing queue of
+                  open tabs.
+                </p>
+              </div>
+              <p class="micro">
+                This saves a reference, not a complete offline copy of the
+                website.
+              </p>
+            </article>
+            <article id="snippets" class="deep-feature">
+              <span class="eyebrow">Save Selected Text and Snippets</span>
+              <div class="feature-mini" aria-hidden="true">
+                <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                  >Select → add context → save</b
+                ><i>↗</i>
+              </div>
+              <h3>Capture the words that made it click.</h3>
+              <p>
+                Select text on a supported website and use Create note or Save
+                text. You can add your own context in the note editor or use the
+                right-click capture option. The source URL and title accompany
+                the saved passage.
+              </p>
+              <div class="feature-benefit">
+                <strong>Why it helps</strong>
+                <p>
+                  Retain the part you need and the source it came from, with
+                  less copying between apps.
+                </p>
+              </div>
+              <p class="micro">
+                Text capture is explicit, rather than continuous collection.
+              </p>
+            </article>
+            <article id="productivity" class="deep-feature">
+              <span class="eyebrow">Productivity Insights</span>
+              <div class="feature-mini" aria-hidden="true">
+                <img src="assets/brand.svg" width="30" height="32" alt="" /><b
+                  >Trends, websites, and focus</b
+                ><i>↗</i>
+              </div>
+              <h3>A useful perspective, without a score.</h3>
+              <p>
+                The overview combines active-time trends, most visited websites,
+                saved-item totals, and focus-session information. Compare your
+                browsing rhythm with the boundaries you have chosen.
+              </p>
+              <div class="feature-benefit">
+                <strong>Why it helps</strong>
+                <p>
+                  Use the information as a starting point for reflection, not as
+                  a judgment of whether a particular day was productive.
+                </p>
+              </div>
+              <p class="micro">
+                Mindnest does not classify tasks or assign a productivity score.
+              </p>
+            </article>
+          </div>
+        </section>
+        <div class="feature-footnote">
+          <strong>A few practical details</strong>
+          <p>
+            Mindnest is a self-management tool, not a security or
+            parental-control product. Page tools require supported HTTP/HTTPS
+            websites and browser permissions. Chrome settings, extension pages,
+            and the Web Store restrict page tools. Incognito is disabled.
+            Exported JSON is not encrypted; importing replaces extension data
+            after confirmation.
+          </p>
+          <p>
+            These screenshots are supplied product examples and may contain
+            earlier labels or example browsing data. Your workspace displays
+            your own local information.
+          </p>
+          <a href="privacy.html">Read the privacy policy →</a>
+        </div>
+        <div class="cta">
+          <div>
+            <h2>A clearer picture. A calmer web.</h2>
+            <p>Start with what matters to you.</p>
+          </div>
+          <a class="btn" href="about.html">The idea behind Mindnest ↗</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="index.html" aria-label="Mindnest home"
+              ><img src="assets/brand.svg" width="36" height="36" alt="" /><span
+                >mindnest<em>.</em></span
+              ></a
+            >
+            <p>
+              A home for your discoveries.<br />A little space for your
+              attention.
+            </p>
+            <span class="privacy-label"
+              ><span class="dot"></span>Local by design. No account
+              needed.</span
+            >
+          </div>
+          <div>
+            <h2>Product</h2>
+            <a href="features.html">All features</a
+            ><a href="how-it-works.html">How it works</a
+            ><a href="features.html#vault">Knowledge vault</a
+            ><a href="features.html#focus">Focus tools</a>
+          </div>
+          <div>
+            <h2>Mindnest</h2>
+            <a href="about.html">About us</a
+            ><a href="contact.html">Contact & support</a
+            ><a href="mailto:mksoltech@gmail.com">mksoltech@gmail.com</a
+            ><a href="contact.html#feedback-form">Email the team</a>
+          </div>
+          <div>
+            <h2>Your information</h2>
+            <a href="privacy.html">Privacy policy</a
+            ><a href="terms.html">Terms & conditions</a
+            ><a href="features.html#control">Data controls</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Mindnest. All rights reserved.</span
+          ><span
+            >Designed &amp; developed by
+            <a
+              href="https://mksoltech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >MKSOL TECH</a
+            ></span
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

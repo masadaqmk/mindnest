@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact Us — Mindnest</title>
+    <meta
+      name="description"
+      content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
+    />
+    <meta name="theme-color" content="#4b3a9a" />
+    <meta property="og:title" content="Contact Us — Mindnest" />
+    <meta
+      property="og:description"
+      content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <nav aria-label="Main navigation">
+          <a class="brand" href="index.html" aria-label="Mindnest home"
+            ><img src="assets/brand.svg" width="36" height="36" alt="" /><span
+              >mindnest<em>.</em></span
+            ></a
+          ><button class="menu" aria-expanded="false" aria-controls="nav-links">
+            Menu
+          </button>
+          <div class="links" id="nav-links">
+            <a href="index.html">Home</a><a href="features.html">Features</a
+            ><a href="how-it-works.html">How it works</a
+            ><a href="about.html">About</a
+            ><a href="contact.html" aria-current="page">Contact</a
+            ><a class="btn nav-cta" href="features.html#popup"
+              >Explore Mindnest ↗</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap">
+        <section class="page-hero">
+          <span class="eyebrow">Questions, ideas, and feedback</span>
+          <h1>Let's make room<br />for <i>a better experience.</i></h1>
+          <p class="lead">
+            Whether something is not working as expected or you have an idea for
+            Mindnest, a clear description helps turn feedback into a useful
+            improvement.
+          </p>
+        </section>
+        <div class="contact-layout">
+          <div>
+            <div class="contact-card">
+              <span class="eyebrow">Product support</span>
+              <h2>Start with what happened.</h2>
+              <p>
+                Have a question, found a problem, or have an idea? Contact the
+                MKSOL TECH team at
+                <a class="contact-email" href="mailto:mksoltech@gmail.com"
+                  >mksoltech@gmail.com <span aria-hidden="true">↗</span></a
+                >
+              </p>
+              <p>
+                Include your Chrome version, the feature you were using, the
+                steps that led to the issue, and what you expected to happen. If
+                it involves page tools, mention whether it happened on a regular
+                website or a Chrome-protected page.
+              </p>
+              <a class="text-link" href="how-it-works.html"
+                >Check the product guide →</a
+              >
+            </div>
+            <div class="contact-card">
+              <span class="eyebrow">Privacy questions</span>
+              <h3>Keep private information out of reports.</h3>
+              <p>
+                Do not send your browsing history, exported vault, passwords, or
+                personal notes unless a specific support process requires it and
+                you choose to share it. Crop or redact screenshots before
+                sharing them.
+              </p>
+              <a class="text-link" href="privacy.html"
+                >Read the privacy policy →</a
+              >
+            </div>
+          </div>
+          <form class="contact-card feedback-form" id="feedback-form">
+            <span class="eyebrow">Get in touch</span>
+            <h2>Let's hear your thoughts.</h2>
+            <p>
+              Complete the form to open your configured email app with a message
+              to mksoltech@gmail.com. Review the message there and send it when
+              you are ready.
+            </p>
+            <label for="topic">What is this about?</label
+            ><select id="topic" name="topic">
+              <option>Product question</option>
+              <option>Report a problem</option>
+              <option>Suggest a feature</option>
+              <option>Privacy question</option></select
+            ><label for="subject">Subject</label
+            ><input
+              id="subject"
+              name="subject"
+              required
+              maxlength="160"
+              placeholder="A short description"
+            /><label for="details">Details</label
+            ><textarea
+              id="details"
+              name="details"
+              required
+              minlength="10"
+              maxlength="1500"
+              rows="6"
+              placeholder="What happened? What would you like to see?"
+            ></textarea
+            ><label for="version">Chrome version (optional)</label
+            ><input
+              id="version"
+              name="version"
+              maxlength="80"
+              placeholder="For example, Chrome 130"
+            /><button type="submit" class="btn">Open email app ↗</button>
+            <p class="micro">
+              Prefer to write directly?
+              <a href="mailto:mksoltech@gmail.com">Email mksoltech@gmail.com</a>
+            </p>
+            <p id="feedback-status" role="status" class="micro"></p>
+          </form>
+        </div>
+        <section class="section">
+          <h2>Quick answers before you go.</h2>
+          <details>
+            <summary>Why do page tools not appear on a Chrome page?</summary>
+            <p>
+              Chrome limits extension actions on settings, extension pages, and
+              the Chrome Web Store. Try a regular HTTP or HTTPS website and
+              check the page-tool settings.
+            </p>
+          </details>
+          <details>
+            <summary>Will my notes sync to another computer?</summary>
+            <p>
+              Mindnest stores extension data locally in your Chrome profile and
+              has no account-based sync service. You can export and import JSON
+              backups. Native Chrome bookmarks follow your browser's own
+              behavior.
+            </p>
+          </details>
+          <details>
+            <summary>How do I remove my data?</summary>
+            <p>
+              Use Settings to delete saved content, analytics and allowance
+              usage, or rules. Deleting Chrome history or native bookmarks
+              requires their explicit actions. See the privacy policy for
+              details.
+            </p>
+          </details>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="index.html" aria-label="Mindnest home"
+              ><img src="assets/brand.svg" width="36" height="36" alt="" /><span
+                >mindnest<em>.</em></span
+              ></a
+            >
+            <p>
+              A home for your discoveries.<br />A little space for your
+              attention.
+            </p>
+            <span class="privacy-label"
+              ><span class="dot"></span>Local by design. No account
+              needed.</span
+            >
+          </div>
+          <div>
+            <h2>Product</h2>
+            <a href="features.html">All features</a
+            ><a href="how-it-works.html">How it works</a
+            ><a href="features.html#vault">Knowledge vault</a
+            ><a href="features.html#focus">Focus tools</a>
+          </div>
+          <div>
+            <h2>Mindnest</h2>
+            <a href="about.html">About us</a
+            ><a href="contact.html">Contact & support</a
+            ><a href="mailto:mksoltech@gmail.com">mksoltech@gmail.com</a><a href="contact.html#feedback-form">Email the team</a>
+          </div>
+          <div>
+            <h2>Your information</h2>
+            <a href="privacy.html">Privacy policy</a
+            ><a href="terms.html">Terms & conditions</a
+            ><a href="features.html#control">Data controls</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Mindnest. All rights reserved.</span
+          ><span
+            >Designed &amp; developed by
+            <a
+              href="https://mksoltech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >MKSOL TECH</a
+            ></span
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

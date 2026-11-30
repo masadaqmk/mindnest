@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>How It Works — Mindnest</title>
+    <meta
+      name="description"
+      content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
+    />
+    <meta name="theme-color" content="#4b3a9a" />
+    <meta property="og:title" content="How It Works — Mindnest" />
+    <meta
+      property="og:description"
+      content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <nav aria-label="Main navigation">
+          <a class="brand" href="index.html" aria-label="Mindnest home"
+            ><img src="assets/brand.svg" width="36" height="36" alt="" /><span
+              >mindnest<em>.</em></span
+            ></a
+          ><button class="menu" aria-expanded="false" aria-controls="nav-links">
+            Menu
+          </button>
+          <div class="links" id="nav-links">
+            <a href="index.html">Home</a><a href="features.html">Features</a
+            ><a href="how-it-works.html" aria-current="page">How it works</a
+            ><a href="about.html">About</a><a href="contact.html">Contact</a
+            ><a class="btn nav-cta" href="features.html#popup"
+              >Explore Mindnest ↗</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap">
+        <section class="page-hero">
+          <span class="eyebrow">From discovery to intention</span>
+          <h1>A simple rhythm.<br /><i>A more useful browser.</i></h1>
+          <p class="lead">
+            You do not need to reorganize your digital life in a day. Start with
+            one useful page, notice your browsing rhythm, and add the boundaries
+            that help.
+          </p>
+        </section>
+        <div class="workflow">
+          <section class="workflow-step">
+            <span class="step-badge">01</span>
+            <div>
+              <h2>Open your personal workspace.</h2>
+              <p>
+                Open Mindnest from Chrome's toolbar. The popup gives you today's
+                estimated active time, sites visited, saved-item count, and a
+                seven-day activity chart. Open the full dashboard when you want
+                more detail.
+              </p>
+              <p>
+                Your workspace starts with your own information. The product
+                does not populate your charts with sample browsing activity.
+              </p>
+              <a href="features.html#popup">Explore the popup →</a>
+            </div>
+            <img
+              src="assets/popup.png"
+              alt="Mindnest toolbar popup with daily stats and quick actions"
+              class="workflow-popup"
+              loading="lazy"
+            />
+          </section>
+          <section class="workflow-step">
+            <span class="step-badge">02</span>
+            <div>
+              <h2>Connect the information you want to revisit.</h2>
+              <p>
+                Optional History access lets Mindnest search existing Chrome
+                history and count future visits. Bookmarks use Chrome's own
+                bookmark collection, so creating, moving, or deleting an item
+                changes your native browser bookmarks.
+              </p>
+              <p>
+                Use date ranges, search, sorting, folder filters, and pagination
+                to find the right item. You can still use the local vault and
+                focus configuration without connecting optional history.
+              </p>
+              <a href="features.html#understand"
+                >History and browsing insights →</a
+              >
+            </div>
+          </section>
+          <section class="workflow-step">
+            <span class="step-badge">03</span>
+            <div>
+              <h2>Save something worth returning to.</h2>
+              <p>
+                On a supported website, save the current page from the popup.
+                Select a passage to create a note or save the text using the
+                page tools. The right-click context menu also offers
+                selected-text capture.
+              </p>
+              <p>
+                Give the item a personal note, tags, or a collection in your
+                knowledge vault. Saving is explicit; the extension does not
+                continuously collect the text you read.
+              </p>
+              <a href="features.html#vault">Inside the knowledge vault →</a>
+            </div>
+          </section>
+          <section class="workflow-step">
+            <span class="step-badge">04</span>
+            <div>
+              <h2>Notice your rhythm, then set a boundary.</h2>
+              <p>
+                Review estimated active time and website insights. A daily
+                allowance can give a particular website a stopping point. A
+                focus session blocks chosen hostnames for a defined period. A
+                recurring schedule repeats a boundary on selected local
+                weekdays.
+              </p>
+              <p>
+                Rules work together: pausing a permanent block does not override
+                an active focus session or schedule. Existing open pages are not
+                forcibly closed when a navigation rule changes.
+              </p>
+              <a href="features.html#focus">Choose your focus tools →</a>
+            </div>
+          </section>
+          <section class="workflow-step">
+            <span class="step-badge">05</span>
+            <div>
+              <h2>Keep your workspace under your control.</h2>
+              <p>
+                Pause tracking, exclude hostnames from new activity aggregates,
+                export a JSON backup, or delete extension data by category.
+                Imports are validated and replace extension data after
+                confirmation.
+              </p>
+              <p>
+                Deleting Chrome history and native bookmarks uses their own
+                explicit dashboard actions. Uninstalling Mindnest removes
+                extension-owned storage without deleting those native Chrome
+                records.
+              </p>
+              <a href="privacy.html">Your data controls →</a>
+            </div>
+          </section>
+        </div>
+        <section class="section">
+          <span class="eyebrow">A few useful distinctions</span>
+          <h2>Know what each control does.</h2>
+          <div class="features">
+            <article class="feature">
+              <h3>Pause is for measurement.</h3>
+              <p>
+                Pausing tracking stops new measurement. It does not remove
+                existing blocks, delete Chrome history, or erase saved notes.
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Allowances use active time.</h3>
+              <p>
+                Measurement pauses when the browser loses focus, you switch
+                away, or you become idle. Sleep and delayed alarms can affect
+                precision.
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Page tools need a website.</h3>
+              <p>
+                Chrome restricts extension actions on settings, extension pages,
+                and the Web Store. Use an ordinary supported HTTP or HTTPS
+                website for capture tools.
+              </p>
+            </article>
+          </div>
+        </section>
+        <div class="cta">
+          <div>
+            <h2>Find a starting point that fits.</h2>
+            <p>Browse the tools and choose what helps your day.</p>
+          </div>
+          <a class="btn" href="features.html">Explore the features ↗</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="index.html" aria-label="Mindnest home"
+              ><img src="assets/brand.svg" width="36" height="36" alt="" /><span
+                >mindnest<em>.</em></span
+              ></a
+            >
+            <p>
+              A home for your discoveries.<br />A little space for your
+              attention.
+            </p>
+            <span class="privacy-label"
+              ><span class="dot"></span>Local by design. No account
+              needed.</span
+            >
+          </div>
+          <div>
+            <h2>Product</h2>
+            <a href="features.html">All features</a
+            ><a href="how-it-works.html">How it works</a
+            ><a href="features.html#vault">Knowledge vault</a
+            ><a href="features.html#focus">Focus tools</a>
+          </div>
+          <div>
+            <h2>Mindnest</h2>
+            <a href="about.html">About us</a
+            ><a href="contact.html">Contact & support</a
+            ><a href="mailto:mksoltech@gmail.com">mksoltech@gmail.com</a
+            ><a href="contact.html#feedback-form">Email the team</a>
+          </div>
+          <div>
+            <h2>Your information</h2>
+            <a href="privacy.html">Privacy policy</a
+            ><a href="terms.html">Terms & conditions</a
+            ><a href="features.html#control">Data controls</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Mindnest. All rights reserved.</span
+          ><span
+            >Designed &amp; developed by
+            <a
+              href="https://mksoltech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >MKSOL TECH</a
+            ></span
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
