@@ -62,8 +62,8 @@ document.querySelector("#feedback-form")?.addEventListener("submit", (e) => {
   const subject = encodeURIComponent("[Mindnest] " + data.get("subject"));
   const body = encodeURIComponent(text);
   const href =
-    "mailto:mksoltech@gmail.com?subject=" + subject + "&body=" + body;
+    "mailto:masadaqofficial@gmail.com?subject=" + subject + "&body=" + body;
   document.querySelector("#feedback-status").textContent =
-    "Your email app will open with a draft. Review it there before sending. If nothing opens, email mksoltech@gmail.com directly.";
+    "Your email app will open with a draft. Review it there before sending. If nothing opens, email masadaqofficial@gmail.com directly.";
   window.location.href = href;
 });

@@ -8,6 +8,10 @@
       name="description"
       content="Explore Mindnest: a local-first Chrome workspace for browsing awareness, useful discoveries, bookmarks, notes, and focus."
     />
+    <meta property="og:image" content="https://masadaqmk.github.io/mindnest/assets/showcase/marquee.png" />
+    <meta property="og:image:width" content="1400" />
+    <meta property="og:image:height" content="560" />
+    <meta property="og:image:alt" content="Mindnest — a calmer browser, a clearer mind" />
     <meta name="theme-color" content="#4b3a9a" />
     <meta property="og:title" content="Features — Mindnest" />
     <meta
@@ -165,53 +169,31 @@
             </figcaption>
           </figure>
         </section>
-        <section class="product-feature" id="remember">
-          <div class="feature-copy">
-            <span class="eyebrow">03 / Smart Bookmark Manager</span>
-            <h2>Bookmarks that<br />feel organized.</h2>
-            <p>
-              Work with your real Chrome bookmarks in one comfortable workspace.
-            </p>
-            <ul class="feature-list">
-              <li>
-                <strong>Keep links in order</strong
-                ><span
-                  >Create links and folders, edit titles and destinations, and
-                  move bookmarks between folders.</span
-                >
-              </li>
-              <li>
-                <strong>Find without digging</strong
-                ><span
-                  >Search bookmarks and folders, filter by folder, sort names,
-                  and choose how many rows to see.</span
-                >
-              </li>
-              <li>
-                <strong>Stay in sync</strong
-                ><span
-                  >Bookmark changes use Chrome's native bookmark system.
-                  Duplicate indicators help identify repeated
-                  destinations.</span
-                >
-              </li>
+        <section class="bookmark-showcase" id="remember" aria-labelledby="bookmarks-heading">
+          <div class="bookmark-story">
+            <span class="eyebrow">03 / YOUR LINKS, IN A BETTER PLACE</span>
+            <div class="bookmark-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4z"/></svg><span>✦</span></div>
+            <h2 id="bookmarks-heading">Less searching.<br /><span>More finding.</span></h2>
+            <p class="bookmark-intro">A thoughtful home for your Chrome bookmarks. Keep useful links in order, and good discoveries within reach.</p>
+            <ul class="bookmark-benefits">
+              <li><span class="bookmark-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9H3z"/></svg></span><div><strong>A place for every link.</strong><p>Create folders, edit destinations, and move bookmarks into the right collection.</p></div></li>
+              <li><span class="bookmark-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><div><strong>Find it without the digging.</strong><p>Search titles and links, filter by folder, and sort your collection.</p></div></li>
+              <li><span class="bookmark-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="11" height="11" rx="2"/><path d="M9 19h9a2 2 0 0 0 2-2V9"/></svg></span><div><strong>Your bookmarks. Still Chrome’s.</strong><p>Manage your native collection and spot repeated destinations with duplicate indicators.</p></div></li>
             </ul>
           </div>
-          <figure class="wide-product">
-            <a
-              href="assets/bookmarks.png"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open full-size bookmarks screenshot"
-              ><img
-                src="assets/bookmarks.png"
-                alt="Mindnest bookmarks table showing folders, saved links, search, and pagination"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              Bookmarks · Your native Chrome collection, thoughtfully presented.
-            </figcaption>
-          </figure>
+          <div class="bookmark-visual">
+            <div class="bookmark-preview-label"><span class="bookmark-live-dot"></span> A LITTLE ORDER. A LOT LESS FRICTION.</div>
+            <figure class="bookmark-browser">
+              <div class="bookmark-browser-bar" aria-hidden="true"><span class="bookmark-window-dots"><i></i><i></i><i></i></span><span>mindnest / bookmarks</span><span>↗</span></div>
+              <a class="bookmark-preview-crop" href="assets/bookmarks.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size Mindnest bookmarks dashboard screenshot">
+                <img src="assets/bookmarks.png" alt="Mindnest bookmarks dashboard with searchable folders, saved links, and bookmark controls" loading="lazy" decoding="async" />
+                <span class="bookmark-preview-open">Explore the full view ↗</span>
+              </a>
+              <figcaption><img src="assets/brand.svg" width="20" height="20" alt="" />Your native Chrome collection, thoughtfully presented.</figcaption>
+            </figure>
+            <div class="bookmark-native-note"><span aria-hidden="true">✓</span><div><strong>One collection. No extra copies.</strong><p>Edits here update your Chrome bookmarks directly.</p></div></div>
+          </div>
+          <div class="bookmark-card-footer"><span>SMALL DETAILS. A CLEARER WORKSPACE.</span><div><span>Folders &amp; links</span><span>Search &amp; filters</span><span>Duplicate indicators</span></div></div>
         </section>
         <section class="section feature-detail-grid">
           <article>
@@ -375,6 +357,15 @@
               Focus mode · A small commitment to your next task.
             </figcaption>
           </figure>
+        </section>
+        <section class="section latest-tools" aria-labelledby="page-tools-heading">
+          <div class="section-heading"><div><span class="eyebrow">Little details that make a difference</span><h2 id="page-tools-heading">Keep the context.<br />Keep your flow.</h2></div><p>Page tools stay close to the content you choose to save. You decide which websites can show them.</p></div>
+          <figure class="campaign-preview"><a href="assets/showcase/03-save-ideas.png" target="_blank" rel="noopener noreferrer"><img src="assets/showcase/03-save-ideas.webp" width="1280" height="800" alt="Mindnest promotional preview showing selected text with Create note and Save text actions" loading="lazy" decoding="async" /></a><figcaption>Selected passages and personal notes, with the source kept close.</figcaption></figure>
+          <div class="features">
+            <article class="feature"><span class="number">YOUR POSITION</span><h3>A bookmark button that moves with you.</h3><p>Drag the floating “Bookmark this page” button out of the way. Its position is remembered and stays within the viewport when you resize your window. Click it to save the current page to Chrome bookmarks.</p></article>
+            <article class="feature"><span class="number">YOUR PERMISSION</span><h3>One site, or all supported sites.</h3><p>Choose “Tools on this site” in the popup for individual access, or “Tools on all sites” to request access across HTTP and HTTPS websites in one Chrome approval. You can manage granted access in Chrome.</p></article>
+            <article class="feature"><span class="number">YOUR CONTEXT</span><h3>Save deliberately. Find it again.</h3><p>Page text is saved when you choose Create note or Save text. Organize saved passages with notes, tags, and collections in your vault. Saved links keep a route back to the original page; they are not offline copies.</p></article>
+          </div>
         </section>
         <section class="section feature-detail-grid" id="control">
           <article>
@@ -690,8 +681,8 @@
             <h2>Mindnest</h2>
             <a href="about.html">About us</a
             ><a href="contact.html">Contact & support</a
-            ><a href="mailto:mksoltech@gmail.com">mksoltech@gmail.com</a
-            ><a href="contact.html#feedback-form">Email the team</a>
+            ><a href="mailto:masadaqofficial@gmail.com">masadaqofficial@gmail.com</a
+            ><a href="contact.html#feedback-form">Email MasadaqMK</a>
           </div>
           <div>
             <h2>Your information</h2>
@@ -705,10 +696,10 @@
           ><span
             >Designed &amp; developed by
             <a
-              href="https://mksoltech.com/"
+              href="https://masadaq-masood.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
-              >MKSOL TECH</a
+              >MasadaqMK</a
             ></span
           ><a href="#top">Back to top ↑</a>
         </div>
